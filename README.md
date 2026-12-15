@@ -1,5 +1,4 @@
-# yolov8-traffic-car-detector
-Real-time car detection in traffic videos using YOLOv8 and OpenCV in Python.
+
 # Traffic Car Detection with YOLOv8
 
 Proyek computer vision sederhana untuk mendeteksi objek **mobil** pada rekaman video lalu lintas menggunakan model pretrained **YOLOv8** (`yolov8n.pt`) dari Ultralytics dan **OpenCV**.
